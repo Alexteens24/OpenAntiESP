@@ -1,0 +1,27 @@
+[versions]
+java = "25"
+paper-1-21-11 = "1.21.11-R0.1-SNAPSHOT"
+paper-26-2 = "26.2.build.84-stable"
+packetevents = "2.13.0"
+fastutil = "8.5.18"
+junit = "6.1.0"
+jmh = "1.37"
+paperweight = "2.0.0-beta.21"
+shadow = "9.6.1"
+
+[libraries]
+paperApi12111 = { module = "io.papermc.paper:paper-api", version.ref = "paper-1-21-11" }
+paperApi262 = { module = "io.papermc.paper:paper-api", version.ref = "paper-26-2" }
+paperDevBundle12111 = { module = "io.papermc.paper:dev-bundle", version.ref = "paper-1-21-11" }
+paperDevBundle262 = { module = "io.papermc.paper:dev-bundle", version.ref = "paper-26-2" }
+packeteventsSpigot = { module = "com.github.retrooper:packetevents-spigot", version.ref = "packetevents" }
+fastutil = { module = "it.unimi.dsi:fastutil", version.ref = "fastutil" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+jmh-core = { module = "org.openjdk.jmh:jmh-core", version.ref = "jmh" }
+jmh-generator-annprocess = { module = "org.openjdk.jmh:jmh-generator-annprocess", version.ref = "jmh" }
+
+[plugins]
+paperweight-userdev = { id = "io.papermc.paperweight.userdev", version.ref = "paperweight" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }

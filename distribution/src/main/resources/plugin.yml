@@ -1,0 +1,20 @@
+name: OpenAntiESP
+version: '${version}'
+main: dev.openantiesp.paper.OpenAntiEspPlugin
+description: Proof-based underground world-data obfuscation for Paper.
+api-version: '${apiVersion}'
+load: POSTWORLD
+depend:
+  - packetevents
+folia-supported: false
+
+commands:
+  openantiesp:
+    description: Shows OpenAntiESP status and diagnostics.
+    usage: /openantiesp <status|metrics>
+    permission: openantiesp.admin
+
+permissions:
+  openantiesp.admin:
+    description: Allows access to OpenAntiESP administration commands.
+    default: op

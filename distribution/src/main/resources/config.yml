@@ -1,0 +1,21 @@
+# V1 supports section-aligned ranges in a vanilla Overworld only.
+worlds:
+  world:
+    enabled: true
+
+protection:
+  min-y: -64
+  max-y: 16
+
+replacement:
+  below-zero: DEEPSLATE
+  above-zero: STONE
+
+visibility:
+  near-player-radius: 4
+
+resource-limits:
+  per-viewer-cache-mib: 32
+
+debug:
+  metrics: false
